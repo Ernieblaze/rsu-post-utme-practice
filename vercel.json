@@ -1,5 +1,7 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+  "redirects": [
+    { "source": "/rsu", "destination": "https://admitme.ng/post-utme/rivers-state-university", "permanent": true },
+    { "source": "/rsu/(.*)", "destination": "https://admitme.ng/post-utme/rivers-state-university", "permanent": true },
+    { "source": "/(.*)", "destination": "https://admitme.ng", "permanent": true }
   ]
 }
